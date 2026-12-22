@@ -35,3 +35,15 @@
 小林看不懂英文，介绍用中文简短。
 - handwrite-app：把Word/PDF/TXT变仿真人圆珠笔手写稿，可选纸张笔迹笔色导出PDF，Windows/macOS离线用，中文效果待实测。
 - MiniSkydive（MiG-NJU/MiniSkydive）：南京大学开源桌面助手，Skydive开源平替，Windows有安装包，可接国内视觉模型，响应约320ms。
+
+
+## 视频工作流项目（2026-12-22 小林让存，下次派活让 Agent 用 GitHub 连接器读这里再用）
+- lemo-opuscar（lemomo-ai/lemo-opuscar，约2.6万星）：99种纯代码电影画风，风格引擎
+- video-shotcraft（约2.5万星）：真实界面宣传片，类剪映工作台
+- brag（latent-spaces/brag，约2.3万星）：官网/代码库一键20秒发布片
+- huashu-art-motion（alchaincyf/huashu-art-motion，约8千星）：名画水墨像素画风动起来
+- html-video（nexu-io/html-video，约4.6千星）：写网页出视频，本地渲染
+- OpenMontage（约5.4万星）：长视频自动粗剪出精华、烧字幕
+- video-use（browser-use/video-use）：素材自动剪辑、字幕、调色
+- HyperFrames（heygen-com/hyperframes）：写网页描述画面动画再渲染成视频
+- sweety-handdraw-video（threerocks/sweety-handdraw-video）：手绘口播全自动，兼容 WorkBuddy
