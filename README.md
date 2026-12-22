@@ -34,3 +34,4 @@
 明确不要：2 security-audit
 小林看不懂英文，介绍用中文简短。
 - handwrite-app：把Word/PDF/TXT变仿真人圆珠笔手写稿，可选纸张笔迹笔色导出PDF，Windows/macOS离线用，中文效果待实测。
+- MiniSkydive（MiG-NJU/MiniSkydive）：南京大学开源桌面助手，Skydive开源平替，Windows有安装包，可接国内视觉模型，响应约320ms。
