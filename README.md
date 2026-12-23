@@ -50,3 +50,6 @@
 
 ## 游戏开发技能库（2026-12-23 小林让存）
 - awesome-gamedev-agent-skills（gamedev-skills/awesome-gamedev-agent-skills）：79个游戏开发技能，覆盖12个引擎（Godot、Unity、Unreal、Roblox、three.js、Phaser等），免费开源 Apache-2.0。安装：npx skills add gamedev-skills/awesome-gamedev-agent-skills。做游戏前先读对应引擎技能再写代码；Unity/Unreal编辑器未实测，动手前先验证。
+
+## 小 Blender / Sculta（2026-12-23 小林让存）
+- Sculta（wrong-nebula/sculta）：专给 AI Agent 的小 Blender，约1.7MB，免费开源 GPL-3.0。能接 MCP 让 Agent 直接捏3D模型，导出 GLB/STL/OBJ 等，省额度。安装试用：npx -y sculta-3d；MCP：npx -y -p sculta-3d sculta-mcp。做游戏/3D前先验证，未实测。
