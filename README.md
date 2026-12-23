@@ -47,3 +47,6 @@
 - video-use（browser-use/video-use）：素材自动剪辑、字幕、调色
 - HyperFrames（heygen-com/hyperframes）：写网页描述画面动画再渲染成视频
 - sweety-handdraw-video（threerocks/sweety-handdraw-video）：手绘口播全自动，兼容 WorkBuddy
+
+## 游戏开发技能库（2026-12-23 小林让存）
+- awesome-gamedev-agent-skills（gamedev-skills/awesome-gamedev-agent-skills）：79个游戏开发技能，覆盖12个引擎（Godot、Unity、Unreal、Roblox、three.js、Phaser等），免费开源 Apache-2.0。安装：npx skills add gamedev-skills/awesome-gamedev-agent-skills。做游戏前先读对应引擎技能再写代码；Unity/Unreal编辑器未实测，动手前先验证。
